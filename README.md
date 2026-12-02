@@ -37,6 +37,21 @@ Try browser-harness in [Browser Use Cloud](https://cloud.browser-use.com/v4?utm_
 
 [![Download my latest 20 X videos](docs/download-latest-20-x-videos.gif)](https://browser-use.com/showcase/videos/download-latest-20-x-videos.mp4)
 
+## 当前标签页 → 选题素材卡（轻量扩展）
+
+把打开的网页整理成带来源的 Markdown：每页包含标题、2–4 条内容要点和一个 X 可写角度。
+浏览器负责提供正文，当前编程 Agent 负责总结；无需新增模型 SDK 或 API key。
+
+在本 checkout 中，对 Agent 说：
+
+> 阅读 `agent-workspace/interaction-skills/research-tabs.md`，把当前打开的网页整理成中文选题素材卡，导出到 `research-cards.md`。
+
+先按下方说明连接 Chrome。运行本地启动器时设置
+`BH_AGENT_WORKSPACE="$PWD/agent-workspace"`，以加载本地扩展。
+详细调用见 [选题素材卡使用说明](agent-workspace/interaction-skills/research-tabs.md)。
+每页默认截取最多 16000 字符，截断和读取失败会单独标注；已有输出文件不会被覆盖。
+此功能读取已加载页面，不主动关闭标签页或切换可见焦点。
+
 ## Setup prompt
 
 Paste into Claude Code or Codex (Cursor: use the [MCP config](#cursor) below):

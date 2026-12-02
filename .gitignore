@@ -9,3 +9,8 @@ build/
 dist/
 .idea/
 .claude/
+
+# Local research exports may contain private browser content.
+/research-cards*.md
+/agent-workspace/research-cards*.md
+/.venv/
